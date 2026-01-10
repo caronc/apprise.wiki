@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 # :heart: Sponsorship and Donations
 
 This project was created and is maintained on the few evenings and weekends I can allocate to it. I pay for many of the notification services Apprise supports so that I can provide support for them and keep everything in working order. Since Apprise supports more than 70+ services, these fee's can really add up.

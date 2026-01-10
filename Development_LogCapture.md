@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 # LogCapture
 `apprise.LogCapture()` allows you to capture all of the logging information within your program.  You may wish to relay the information to screen, or maybe you just want to have a look at it's contents when one or more notifications fail to be delivered.
 

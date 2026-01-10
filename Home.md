@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 ## Introduction
 Apprise lets you send notifications to a large number of support notification services. The lightweight framework can be easily integrated into an of your python applications.  Or you can simply send notifications right from the command line.
 

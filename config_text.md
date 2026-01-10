@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 ## Text Based Apprise Configuration
 The TEXT Based configuration files are pretty straight forward and very easy to work with.  You just provide a list of your notification URLs like so.
 ```apache

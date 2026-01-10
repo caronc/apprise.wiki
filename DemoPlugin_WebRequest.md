@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 # A Web Request Apprise Notification Example
 This example shows a basic template of how one might build a Notification Service that is required to connect to an upstream web service and send a payload.
 

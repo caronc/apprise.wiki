@@ -1,3 +1,11 @@
+<!-- APPRISEIT_MIGRATION_BANNER_START -->
+> [!IMPORTANT]
+> **Documentation Moved**: This Wiki is archived and no longer maintained.
+>
+> :point_right: Please view the official documentation at **[AppriseIt.com](https://appriseit.com)** for the latest content.
+---
+<!-- APPRISEIT_MIGRATION_BANNER_END -->
+
 # Custom Notifications
 This functionality is only available starting at Apprise v1+. The idea is to no longer be limited to just the Notification Services already built into Apprise.  Instead you can now very easily write your own and assign it to your own `schema://`
 
